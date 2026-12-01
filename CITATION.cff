@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Arbitrarily slow horizon crossing and pre-horizon Planckian vacuum stress in causal two-shell collapse under the dominant energy condition"
+version: "1.0.0"
+repository-code: "https://github.com/tommac/two-shell-planck"
+license: CC-BY-4.0
+authors:
+  - family-names: "Maciejewski"
+    given-names: "Tom"
+    orcid: "https://orcid.org/0009-0004-5702-5302"
+doi: "10.5281/zenodo.24726664"
+keywords:
+  - "gravitational collapse"
+  - "dominant energy condition"
+  - "thin shells"
+  - "Vaidya metric"
+  - "Hawking radiation"
+  - "semiclassical gravity"
+preferred-citation:
+  type: generic
+  title: "Arbitrarily slow horizon crossing and pre-horizon Planckian vacuum stress in causal two-shell collapse under the dominant energy condition"
+  authors:
+    - family-names: "Maciejewski"
+      given-names: "Tom"
+      orcid: "https://orcid.org/0009-0004-5702-5302"
+  year: 2026
+  notes: "Preprint"
+  doi: "10.5281/zenodo.24726664"

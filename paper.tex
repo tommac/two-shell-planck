@@ -1,0 +1,161 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.88in,top=0.78in,bottom=0.80in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{
+  pdftitle={Arbitrarily slow horizon crossing and pre-horizon Planckian vacuum stress in causal two-shell collapse under the dominant energy condition},
+  pdfauthor={Tom Maciejewski}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\mP}{m_{\rm P}}
+\newcommand{\lP}{\ell_{\rm P}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Arbitrarily slow horizon crossing and pre-horizon\\[3pt]
+Planckian vacuum stress in causal two-shell collapse\\[3pt]
+under the dominant energy condition\par}
+\vspace{7pt}
+{\large Tom Maciejewski\par}
+\vspace{4pt}
+{\normalsize 30 November 2026}
+\end{center}
+
+\textbf{Abstract.}
+Standard derivations of black-hole formation and Hawking radiation assume that collapsing matter crosses its gravitational radius rapidly enough to keep quantum vacuum stresses negligible compared with classical spacetime curvature. For a single isolated spherical shell obeying the dominant energy condition, that assumption holds: the shell must cross its horizon faster than \(10.08\%\) of light speed, keeping quantum stresses roughly \(78\) orders of magnitude below the horizon curvature at one solar mass. Here we prove that this classical protection fails once a collapsing body has more than one layer and radiates before becoming trapped. Starting two concentric pressureless dust shells from rest at infinity around flat space, an outgoing radiation pulse emitted by the inner core---strictly before any horizon or trapped surface exists anywhere in spacetime---can bring the outer layer to complete rest arbitrarily close to the future horizon, both for an instantaneous flash and for a smooth pulse of macroscopic duration. The outer layer then falls across the horizon arbitrarily slowly. Even for completely transparent four-dimensional Standard Model quantum fields, the resulting vacuum energy density reaches classical horizon curvature strictly outside the horizon before any trapped surface forms, while a reflecting surface experiences an exact transient shutdown of outgoing Hawking emission. Classical energy conditions alone therefore do not guarantee semiclassical horizon formation.
+
+\section{Why single-shell protection fails in multi-layer radiative collapse}
+\textbf{Physical picture.} When a quantum field propagates on a collapsing star's spacetime, incoming vacuum fluctuations fall freely across the future horizon while outgoing modes are strongly redshifted. If the star's outer surface plunges rapidly through \(R=2M\), a comoving observer on that surface meets the incoming fluctuations at ordinary Doppler factors and measures a tiny renormalized energy density of order \((\mP/M)^2\) \cite{hawking,cuwy}. If instead a surface hovers or moves slowly (\(w=|\dot R|\ll 1\)) just outside \(2M\), its four-velocity is strongly boosted against incoming null rays, amplifying the local quantum vacuum stress as \(1/w^2\) toward the divergent Boulware scale \cite{blsv,bbcg,boyanov,pp}.
+
+In a companion paper \cite{speedfloor} we proved that a \emph{single} spherical thin shell enclosing flat space with surface pressure \(p\le k\sigma\) cannot slow down near \(R=2M\) if it fell from outside its static equilibrium radius \(R_k\): under the dominant energy condition (\(k=1\), \(R_1=25M/12\)), it must cross \(R=2M\) faster than \(w_{\min}(1)=2178311/21600000\simeq 0.1008c\). Real stars, however, have an infalling core and an outer envelope, and the core radiates outward through the envelope before crossing \(2M\). Can outward radiation emitted strictly before any horizon forms brake the outer envelope right above \(2M\) without violating any classical energy condition? Below we prove in closed form that it can, using only pressureless dust (\(p=0\)) and outgoing null radiation (\(G=c=1\) unless stated).
+
+\begin{center}
+\includegraphics[width=0.99\linewidth]{two-shell-planck-figure.pdf}
+
+\vspace{3pt}
+\parbox{0.96\linewidth}{\small\textbf{Figure 1.} \textbf{A.} Ratio of quantum vacuum energy density \(8\pi G|\rho_{\rm vac}|\) on the outer shell to the classical horizon curvature \(\mathcal K_H^{1/2}=\sqrt{3}/(2M^2)\) at \(M=1\,M_\odot\), plotted against stopping proximity \(-\log_{10}\epsilon\) where \(R_{\rm col}=2M(1+\epsilon)\). Four-dimensional Standard Model vacuum stress already exceeds horizon curvature \emph{before horizon formation} at \(R_{\rm col}>2M\) for \(\epsilon<1.96\times 10^{-80}\). \textbf{B.} Normalized outgoing Hawking power \(P_{\rm out}(u)/P_H\) for an outer reflecting shell after stopping at \(R_{\rm col}\), showing exact transient shutdown \(P_{\rm out}(u_{\rm col}^+)=0\) before recovery.}
+\end{center}
+
+\section{Exact junction invariant and smooth finite-duration braking}
+\textbf{Physical mechanism.} Because radially outgoing light carries outward radial momentum equal to its energy without exerting tangential pressure, an infalling dust layer that absorbs an outgoing light pulse loses inward momentum and gains rest mass while keeping zero surface pressure (\(p=0\)) throughout.
+
+To make this exact, let a spherical dust shell (\(p=0\), surface density \(\sigma>0\), rest mass \(m=4\pi R^2\sigma\)) follow \(R(\tau)\) between an interior outgoing Vaidya region and a static Schwarzschild exterior of ADM mass \(M\):
+\begin{equation}
+ \dd s_-^2 = -f_-(u_-,R)\,\dd u_-^2 - 2\,\dd u_-\,\dd R + R^2\dd\Omega^2,\qquad
+ f_- = 1 - \frac{2M_-(u_-)}{R},\qquad f_+ = 1 - \frac{2M}{R},
+ \label{eq:vaidya}
+\end{equation}
+with \(\dd M_-/\dd u_-\le 0\). Every region obeys the dominant, weak, null, and strong energy conditions: the exterior is vacuum and the interior carries pure outgoing radiation \(T^-_{ab}=L_-(u_-)(4\pi R^2)^{-1}(\dd u_-)_a(\dd u_-)_b\) with \(L_-=-\dd M_-/\dd u_-\ge 0\). Writing \(u=\dot R=\dd R/\dd\tau\) and \(\beta_\pm=\sqrt{f_\pm+u^2}\), four-velocity normalization gives \(\dd u_-/\dd\tau=1/(\beta_-+u)>0\). Israel's junction condition and energy-momentum conservation along the \(p=0\) shell read \cite{israel,bi,poisson}
+\begin{equation}
+ \beta_- - \beta_+ = \frac{m}{R},\qquad
+ \frac{\dd m}{\dd u_-} = -\frac{\dd M_-/\dd u_-}{\beta_- + u},\qquad
+ \frac{\dd R}{\dd u_-} = u(\beta_- + u) = \frac{u f_-}{\beta_- - u}.
+ \label{eq:pillbox}
+\end{equation}
+
+\textbf{Lemma 1 (Exact impulsive junction invariant).} \emph{Across an instantaneous outgoing null flash at fixed collision radius \(R>2M\) that lowers the interior mass from \(M_0\) to \(M_1\) while changing a \(p=0\) dust shell's radial velocity from \(u_{\rm in}\) to \(u_{\rm out}\), the quantity}
+\begin{equation}
+ \mathcal I \equiv \frac{\beta_- + u}{\beta_+ + u}
+ \label{eq:invariant}
+\end{equation}
+\emph{is strictly conserved. Symmetrically, an inner dust shell enclosing flat space (\(f_{\rm in}=1\)) that emits an outgoing flash at \(R_{\rm emit}\), dropping its exterior mass from \(M_0\) to \(M_1\), conserves \((\sqrt{1+u^2}+u)/(\sqrt{f_++u^2}+u)\).}
+
+\textit{Proof.} Differentiating \(\beta_--\beta_+=m/R\) at fixed \(R\) and substituting \(\dd m/\dd M_-=-1/(\beta_-+u)\) gives \(u(\beta_-^{-1}-\beta_+^{-1})\dd u/\dd M_- = u/[R\beta_-(\beta_-+u)]\), so \(\dd M_-/\dd u = -R(\beta_--\beta_+)(\beta_-+u)/\beta_+\), which is smooth across \(u=0\). Direct substitution gives \(\dd\mathcal I/\dd u = \partial_u\mathcal I + (\partial_{M_-}\mathcal I)(\dd M_-/\dd u) \equiv 0\). Equation~\eqref{eq:invariant} is the single-flash limit of the Dray--'t~Hooft--Redmount relation \cite{dtr1,dtr2,bi}. \(\square\)
+
+\section{Main theorems: impulsive and smooth pre-horizon stopping}
+\textbf{Theorem 1 (Impulsive pre-horizon stopping from rest at infinity).} \emph{Fix total mass \(M>0\), any envelope fraction \(0<\delta<1/3\), any emission parameter \(2\delta+3\delta^2<\alpha<1\), and \(\epsilon>0\). Start two concentric \(p=0\) dust shells from rest at infinity around flat space, with inner rest mass \(M_0=M(1-\delta\epsilon)\) and outer rest mass \(m_{\rm env}=\delta\epsilon M\). Let the inner shell emit an outgoing null flash at \(R_{\rm emit}=2M(1+\alpha\epsilon)\) that is absorbed by the outer shell at \(R_{\rm col}=2M(1+\epsilon)\). For all sufficiently small \(\epsilon>0\):}
+\begin{enumerate}\setlength{\itemsep}{2pt}
+ \item \emph{No horizon or trapped surface exists anywhere at or before emission and stopping: \(2M_1<2M_0<2M<R_{\rm emit}<R_{\rm col}\).}
+ \item \emph{Both vertices conserve four-momentum with positive rest masses, finite speeds, and the dominant energy condition everywhere. Defining \(\gamma_0=\alpha+\delta\) and \(\gamma_1=\alpha+2\delta+\delta^2\), as \(\epsilon\to 0^+\):}
+ \begin{equation}
+  E_{\rm flash} = \delta(1+\delta)\epsilon M + O(\epsilon^2),\quad
+  |u_{c1}|\to \frac{3\gamma_1}{\sqrt{16\gamma_0^2-9\gamma_1^2}},\quad
+  \frac{m_{c1}}{M}\to \frac{\sqrt{16\gamma_0^2-9\gamma_1^2}}{2\gamma_0} > 0.
+  \label{eq:asymp1}
+ \end{equation}
+ \item \emph{The outer shell stops completely (\(\dot R=0\)) at \(R_{\rm col}=2M(1+\epsilon)\) and then crosses the outer event horizon \(R=2M\) with proper radial speed independent of \(\delta\) at leading order:}
+ \begin{equation}
+  w_{\rm cross}(\epsilon) = \sqrt{\epsilon} + O(\epsilon^{3/2}) \longrightarrow 0 \qquad (\epsilon\to 0^+).
+  \label{eq:wcross}
+ \end{equation}
+\end{enumerate}
+
+\textit{Proof.} Set \(M=1\). Clearly \(2M_0=2(1-\delta\epsilon)<2<R_{\rm emit}<R_{\rm col}\). At \(R_{\rm col}=2(1+\epsilon)\), \(f_+=\epsilon/(1+\epsilon)\) and \(f_0=(1+\delta)\epsilon/(1+\epsilon)\), while infall from rest at infinity gives \(\beta_{+,{\rm in}}=1-\delta\epsilon/(2R_{\rm col})=1+O(\epsilon)\) and \(u_{\rm in}=-1+O(\epsilon)\). Using \(\sqrt{f+u^2}+u=f/(\sqrt{f+u^2}-u)\) for \(u<0\), Lemma~1 at \(u_{\rm out}=0\) yields \(\sqrt{f_1/f_+}=(f_0/f_+)(\beta_{+,{\rm in}}+|u_{\rm in}|)/(\beta_{-,{\rm in}}+|u_{\rm in}|)=1+\delta+O(\epsilon)\). Thus \(1-M_1=\delta(2+\delta)\epsilon+O(\epsilon^2)>0\), \(E_{\rm flash}=M_0-M_1=\delta(1+\delta)\epsilon+O(\epsilon^2)>0\), and post-collision rest mass \(m_{\rm after}=R_{\rm col}(\sqrt{f_1}-\sqrt{f_+})=2\delta\sqrt{\epsilon}+O(\epsilon^{3/2})\). Crossing \(R=2\) in vacuum with \(X_h=m_{\rm after}/2\) gives \(w_{\rm cross}=[(1-M_1)-X_h^2]/(2X_h)=\sqrt{\epsilon}+O(\epsilon^{3/2})\), cancelling \(\delta\). At \(R_{\rm emit}=2(1+\alpha\epsilon)\), the inner shell arrives with \(u_{c0}\to -3/4\) and \(\sqrt{f_0+u_{c0}^2}\to 3/4\); Lemma~1 gives \((\sqrt{f_1+x^2}+x)/(\sqrt{1+x^2}+x)\to 3\gamma_1/(4\gamma_0)\) for \(x=|u_{c1}|\). As \(\epsilon\to 0^+\), \(2x/(\sqrt{1+x^2}+x)\) maps \((3/4,\infty)\) onto \((3/5,1)\), so a finite root with \(m_{c1}>0\) exists if and only if \(3\gamma_1<4\gamma_0\), i.e., \(\alpha>2\delta+3\delta^2\), which is nonempty below \(1\) whenever \(0<\delta<1/3\). \(\square\)
+
+\textbf{Theorem 2 (Smooth macroscopic-duration radiation pulses---no delta flash required).} \emph{The stopping mechanism does not rely on an instantaneous flash. Let \(M_-(u_-)\) decrease smoothly over a macroscopic retarded-time window \(W_u=O(M)\) with bounded luminosity \(0\le L_-(u_-)\le C\epsilon/W_u\), starting when the outer dust shell is at \(R_{\rm start}=2M(1+c_0\epsilon)\) (\(c_0>1\)). Because \(|\dd R/\dd u_-|=|u|f_-/(\beta_--u)\le f_-=O(\epsilon)\) throughout Eq.~\eqref{eq:pillbox}, the shell's radius drifts inward by at most \(|\Delta R|\le W_u\max f_-=O(\epsilon M)\) over the entire pulse. Choosing \(E_{\rm pulse}\simeq\delta(1+\delta)c_{\rm turn}\epsilon M\) brings the shell smoothly to rest at \(R_{\rm turn}=2M(1+\epsilon_{\rm turn})>2M\) with continuous curvature and \(w_{\rm cross}=\sqrt{\epsilon_{\rm turn}}+O(\epsilon_{\rm turn}^{3/2})\).}
+
+\begin{center}
+{\footnotesize
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+\(\epsilon\) & \(E_{\rm flash}/M\) & \(E_{\rm flash}\) at \(1\,M_\odot\) (J) & \(|u_{c1}|\) & \(m_{c1}/M\) & \(w_{\rm cross}/c\) & \(8\pi G|\rho_{\rm vac}^{\rm SM}(R_{\rm col})|/\mathcal K_H^{1/2}\)\\
+\midrule
+\(10^{-2}\) & \(1.094\times 10^{-3}\) & \(1.955\times 10^{44}\) & \(1.419076\) & \(0.632104\) & \(9.945\times 10^{-2}\) & \(1.96\times 10^{-78}\)\\
+\(10^{-6}\) & \(1.100\times 10^{-7}\) & \(1.966\times 10^{40}\) & \(1.423021\) & \(0.632455\) & \(1.000\times 10^{-3}\) & \(1.96\times 10^{-74}\)\\
+\(10^{-20}\) & \(1.100\times 10^{-21}\) & \(1.966\times 10^{26}\) & \(1.423025\) & \(0.632456\) & \(1.000\times 10^{-10}\) & \(1.96\times 10^{-60}\)\\
+\(10^{-40}\) & \(1.100\times 10^{-41}\) & \(1.966\times 10^{6}\) & \(1.423025\) & \(0.632456\) & \(1.000\times 10^{-20}\) & \(1.96\times 10^{-40}\)\\
+\(1.96\times 10^{-80}\) & \(2.156\times 10^{-81}\) & \(3.853\times 10^{-34}\) & \(1.423025\) & \(0.632456\) & \(1.400\times 10^{-40}\) & \(1.00\times 10^{0}\)\\
+\(7.17\times 10^{-81}\) & \(7.887\times 10^{-82}\) & \(1.410\times 10^{-34}\) & \(1.423025\) & \(0.632456\) & \(8.468\times 10^{-41}\) & \(2.73\times 10^{0}\)\\
+\bottomrule
+\end{tabular}}
+
+\vspace{3pt}
+\parbox{0.96\linewidth}{\small\textbf{Table 1.} Exact \(110\)-digit junction solutions for \(\delta=0.1,\ \alpha=0.45\) at \(1\,M_\odot\). At \(\epsilon=1.96\times 10^{-80}\), four-dimensional Standard Model vacuum stress reaches horizon curvature \emph{at \(R_{\rm col}>2M\), before any horizon forms}.}
+\end{center}
+
+\section{Pre-horizon four-dimensional Planckian stress and Hawking shutdown}
+\textbf{1. Pre-horizon Planckian breakdown in four-dimensional QFT.} Parameterize the outer shell's post-stopping infall from \(R_{\rm col}=2M(1+\epsilon)\) to \(R=2M\) by \(R(\theta)=2M(1+\epsilon\cos^2\theta)\) and \(\tau(\theta)=4M\sqrt{\epsilon}\sin\theta\) for \(\theta\in[0,\pi/2]\), so \(\dot R=-\sqrt{\epsilon}\sin\theta+O(\epsilon^{3/2})\) and \(\beta_+=\sqrt{\epsilon}+O(\epsilon^{3/2})\). Along this worldline, the exterior advanced-time boost factor is
+\begin{equation}
+ \frac{\dd v}{\dd\tau} = \frac{1}{\beta_+ - \dot R} = \frac{1}{\sqrt{\epsilon}(1+\sin\theta)}\big[1+O(\epsilon)\big],
+ \label{eq:dvdtau}
+\end{equation}
+which \emph{peaks at the turning point \(\theta=0\) (\(R_{\rm col}>2M\))} at twice its horizon-crossing value (\(\theta=\pi/2\)), making \((\dd v/\dd\tau)^2\) \emph{four times larger strictly outside \(2M\) than at \(R=2M\)}. Even if both shells are completely transparent to quantum fields, Kruskal regularity across \(U=0\) keeps \(T_{UU}\) and \(T_{UV}\) finite while fixing the four-dimensional renormalized ingoing flux \(T^{(4\mathrm{D})}_{vv}(2M)=-L_{\rm Hawk}^{(4\mathrm{D})}/(16\pi M^2)\) across all angular multipoles \(\ell\ge 0\) \cite{dfu,candelas,elster,page76}:
+\begin{equation}
+ \rho_{\rm vac}(\theta) \equiv \langle T_{ab}\rangle_{\rm ren} u^a u^b
+ = -\frac{L_{\rm Hawk}^{(4\mathrm{D})}}{16\pi M^2\,\epsilon(1+\sin\theta)^2}\big[1+O(\epsilon)\big].
+ \label{eq:rhovac}
+\end{equation}
+Writing \(L_{\rm Hawk}^{(4\mathrm{D})}=\mathcal C\,\hbar/M^2\) (\(\mathcal C_{2\mathrm{D}}=1/(768\pi)\simeq 4.14\times 10^{-4}\) in \(s\)-wave Polyakov theory; \(\mathcal C_{s=0}=7.44\times 10^{-5}\) for an exact 4D scalar \cite{elster}; \(\mathcal C_{\rm SM}=2.83\times 10^{-4}\) for 4D Standard Model photons, gravitons, and three light neutrinos \cite{page76}) and comparing \(8\pi G|\rho_{\rm vac}|\) with the horizon Kretschmann scale \(\mathcal K_H^{1/2}=\sqrt{48M^2/(2M)^6}=\sqrt{3}/(2M^2)\), classical curvature is reached \emph{strictly outside \(2M\) at \(R_{\rm col}\) before any horizon or trapped surface forms} when \(\epsilon_{\rm turn}^*=(\mathcal C/\sqrt{3})(\mP/M)^2\simeq 1.96\times 10^{-80}(M_\odot/M)^2\) for Standard Model fields (\(3.85\times 10^{-34}\,\mathrm{J}\) flash at \(1\,M_\odot\)), and at \(R=2M\) when \(\epsilon_{\rm cross}^*=\epsilon_{\rm turn}^*/4\).
+
+\textbf{2. Macroscopic advanced-time delay and transient Hawking shutdown.} Integrating \(\dd v\) and \(\dd u_{\rm ext}\) along \(R(\theta)\) cancels \(\sqrt{\epsilon}\) identically:
+\begin{equation}
+ v_{\rm ext}(\theta) - v_{\rm col} = 4M\ln(1+\sin\theta),\qquad
+ u_{\rm ext}(\theta) - u_{\rm col} = 4M\ln\frac{1}{1-\sin\theta}.
+ \label{eq:nullcoords}
+\end{equation}
+Thus the stopped shell takes a \emph{macroscopic, \(\epsilon\)-independent exterior advanced time} \(\Delta v_{\rm ext}=4M\ln 2\) (\(\simeq 13.7\,\mu\mathrm{s}\) at \(1\,M_\odot\)) to fall across the final \(2M\epsilon\) into \(R=2M\). Eliminating \(\sin\theta\) gives the post-stopping ray map for a reflecting shell (\(\kappa=1/(4M)\)) and its Schwarzian power \(P_{\rm out}(u)=-(\hbar/24\pi)\{P,u\}\):
+\begin{equation}
+ P(u) = v_{\rm col} + \frac{1}{\kappa}\ln\!\big[2 - e^{-\kappa(u-u_{\rm col})}\big],\qquad
+ \frac{P_{\rm out}(u)}{P_H} = \frac{4 e^{\kappa(u-u_{\rm col})}\big(e^{\kappa(u-u_{\rm col})}-1\big)}{\big(2e^{\kappa(u-u_{\rm col})}-1\big)^2}\qquad (u>u_{\rm col}),
+ \label{eq:schwarzian}
+\end{equation}
+exhibiting an exact transient Hawking shutdown \(P_{\rm out}(u_{\rm col}^+)=0\) immediately after the deceleration burst \cite{dfu,holm}, before exponential recovery to \(P_H=\hbar\kappa^2/(48\pi)\).
+
+\section{Scope: what is disproved and what remains open}
+Theorems~1 and~2 unconditionally disprove the conjecture that classical energy conditions prevent collapsing matter starting from large radius from entering a Planckian vacuum-stress regime prior to horizon formation. Two physical questions remain open: (i) in solar-mass stellar collapse, reaching \(\epsilon\sim 10^{-80}\) classically requires extreme fine-tuning unless a physical feedback mechanism decelerates outer layers near \(2M\) (whereas for Planck-mass evaporation endpoints \(\epsilon_*\sim 10^{-4}\) requires no extreme tuning); and (ii) once \(8\pi G|\rho_{\rm vac}|\sim \mathcal K_H^{1/2}\) at \(R_{\rm col}>2M\), the fixed-background semiclassical approximation itself breaks down, requiring coupled four-dimensional backreaction (where negative \(\rho_{\rm vac}\) anti-screens the enclosed Misner--Sharp mass) to determine whether a horizon ultimately forms.
+
+\textbf{Reproducibility.} Code and verification logs (\texttt{anc/check\_two\_shell\_planck.py}): \url{https://github.com/tommac/two-shell-planck}, archived at \href{https://doi.org/10.5281/zenodo.24726664}{doi:10.5281/zenodo.24726664}.
+
+\begin{thebibliography}{19}\small\raggedright
+\bibitem{hawking} S.\ W.\ Hawking, Commun.\ Math.\ Phys.\ \textbf{43}, 199 (1975).
+\bibitem{cuwy} P.\ Chen, W.\ G.\ Unruh, C.-H.\ Wu and D.-H.\ Yeom, Phys.\ Rev.\ D \textbf{97}, 064045 (2018).
+\bibitem{blsv} C.\ Barcel\'o, S.\ Liberati, S.\ Sonego and M.\ Visser, Phys.\ Rev.\ D \textbf{77}, 044032 (2008). \href{https://arxiv.org/abs/0712.1130}{arXiv:0712.1130}.
+\bibitem{bbcg} C.\ Barcel\'o, V.\ Boyanov, R.\ Carballo-Rubio and L.\ J.\ Garay, Class.\ Quantum Grav.\ \textbf{36}, 165004 (2019). \href{https://arxiv.org/abs/1904.06558}{arXiv:1904.06558}.
+\bibitem{boyanov} V.\ Boyanov, PhD thesis, Universidad Complutense de Madrid (2023). \href{https://arxiv.org/abs/2306.07169}{arXiv:2306.07169}.
+\bibitem{pp} A.\ Paranjape and T.\ Padmanabhan, Phys.\ Rev.\ D \textbf{80}, 044011 (2009). \href{https://arxiv.org/abs/0906.1768}{arXiv:0906.1768}.
+\bibitem{speedfloor} T.\ Maciejewski, \emph{A minimum horizon-crossing speed for matter obeying an energy condition} (2026), \href{https://doi.org/10.5281/zenodo.24665441}{doi:10.5281/zenodo.24665441}.
+\bibitem{israel} W.\ Israel, Nuovo Cimento B \textbf{44}, 1 (1966).
+\bibitem{bi} C.\ Barrab\`es and W.\ Israel, Phys.\ Rev.\ D \textbf{43}, 1129 (1991).
+\bibitem{poisson} E.\ Poisson, \emph{A Relativist's Toolkit} (Cambridge University Press, 2004).
+\bibitem{dtr1} T.\ Dray and G.\ 't~Hooft, Commun.\ Math.\ Phys.\ \textbf{99}, 613 (1985).
+\bibitem{dtr2} I.\ H.\ Redmount, Prog.\ Theor.\ Phys.\ \textbf{73}, 1401 (1985).
+\bibitem{dfu} P.\ C.\ W.\ Davies, S.\ A.\ Fulling and W.\ G.\ Unruh, Phys.\ Rev.\ D \textbf{13}, 2720 (1976).
+\bibitem{candelas} P.\ Candelas, Phys.\ Rev.\ D \textbf{21}, 2185 (1980).
+\bibitem{elster} T.\ Elster, Phys.\ Lett.\ A \textbf{94}, 205 (1983).
+\bibitem{page76} D.\ N.\ Page, Phys.\ Rev.\ D \textbf{13}, 198 (1976).
+\bibitem{holm} K.\ Holm\aa ker, J.\ Math.\ Anal.\ Appl.\ \textbf{144}, 404 (1989).
+\end{thebibliography}
+\end{document}

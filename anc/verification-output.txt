@@ -1,0 +1,16 @@
+$ python3 anc/verify.py
+[OK] two-shell-planck stdlib 115-digit Decimal verification passed down to eps = 1e-80.
+
+$ python3 anc/check_two_shell_planck.py
+[OK] Symbolic DTR junction invariant and Schwarzian shutdown identities verified.
+[OK] Smooth finite-duration pulse verified at eps=1e-6 (W_u=0.40 M): eps_turn=1.4252e-06, w_cross/sqrt(eps_turn)=1.00000722
+[OK] Smooth finite-duration pulse verified at eps=1e-78 (W_u=0.40 M): eps_turn=1.4252e-78, w_cross/sqrt(eps_turn)=1.00000799
+
+Exact 110-digit Table 1 (delta = 0.1, alpha = 0.45):
+  eps=    1e-2 | E_flash/M=1.094e-03 (1.955e+44 J) | |u_c1|=1.419076 | m_c1/M=0.632104 | w_cross=9.945e-02 | Pre-hor SM=1.96e-78 | Cross 2D=7.25e-79
+  eps=    1e-6 | E_flash/M=1.100e-07 (1.966e+40 J) | |u_c1|=1.423025 | m_c1/M=0.632455 | w_cross=1.000e-03 | Pre-hor SM=1.96e-74 | Cross 2D=7.17e-75
+  eps=   1e-20 | E_flash/M=1.100e-21 (1.966e+26 J) | |u_c1|=1.423025 | m_c1/M=0.632456 | w_cross=1.000e-10 | Pre-hor SM=1.96e-60 | Cross 2D=7.17e-61
+  eps=   1e-40 | E_flash/M=1.100e-41 (1.966e+06 J) | |u_c1|=1.423025 | m_c1/M=0.632456 | w_cross=1.000e-20 | Pre-hor SM=1.96e-40 | Cross 2D=7.17e-41
+  eps=1.96e-80 | E_flash/M=2.156e-81 (3.853e-34 J) | |u_c1|=1.423025 | m_c1/M=0.632456 | w_cross=1.400e-40 | Pre-hor SM=9.99e-01 | Cross 2D=3.66e-01
+  eps=7.17e-81 | E_flash/M=7.887e-82 (1.409e-34 J) | |u_c1|=1.423025 | m_c1/M=0.632456 | w_cross=8.468e-41 | Pre-hor SM=2.73e+00 | Cross 2D=1.00e+00
+[OK] Saved figure to two-shell-planck-figure.pdf
