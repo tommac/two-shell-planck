@@ -21,6 +21,7 @@ Standard derivations of black-hole formation and Hawking radiation assume that c
 | [`paper.tex`](paper.tex) | LaTeX source |
 | [`paper.bib`](paper.bib) | Structured BibTeX references |
 | [`two-shell-planck-figure.pdf`](two-shell-planck-figure.pdf) | Vector PDF figure |
+| [`TwoShellPlanck/`](TwoShellPlanck/) | Zero-dependency Lean 4.35.0 formalization (`lake build && lake env leanchecker --fresh`) |
 | [`anc/`](anc/) | Verification scripts (`anc/verify.py`, `anc/check_two_shell_planck.py`) and recorded output (`anc/verification-output.txt`) |
 
 ## Checking the computations
@@ -28,6 +29,9 @@ Standard derivations of black-hole formation and Hawking radiation assume that c
 ```bash
 python3 anc/verify.py
 python3 anc/check_two_shell_planck.py
+lake build
+lake env lean AxiomAudit.lean
+lake env leanchecker --fresh
 ```
 
 ## Citing this paper

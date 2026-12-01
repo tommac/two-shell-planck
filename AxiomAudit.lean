@@ -1,0 +1,19 @@
+import TwoShellPlanck
+
+open TwoShellPlanck
+
+#print axioms dtr_conjugate_invariant
+#print axioms stopping_metric_law
+#print axioms stopping_conjugate_exact
+#print axioms infall_from_rest_sum
+#print axioms smooth_pulse_drift_bound
+#print axioms admissible_alpha_window_nonempty
+#print axioms emission_threshold_iff
+#print axioms post_emission_core_mass_sq_pos
+#print axioms pre_horizon_causal_ordering
+#print axioms horizon_crossing_delta_cancellation
+#print axioms table1_benchmark_admissible
+#print axioms turnaround_boost_fourfold
+#print axioms schwarzian_shutdown_at_collision
+#print axioms schwarzian_pos_after_collision
+#print axioms schwarzian_strictly_subthermal

@@ -1,0 +1,6 @@
+name = "TwoShellPlanck"
+version = "0.1.0"
+defaultTargets = ["TwoShellPlanck"]
+
+[[lean_lib]]
+name = "TwoShellPlanck"
